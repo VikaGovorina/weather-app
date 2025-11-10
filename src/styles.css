@@ -1,0 +1,39 @@
+
+form {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px;
+}
+
+#forecast-content {
+    background-color: lightpink;
+    margin: 60px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#forecast-content:empty {
+    background-color: transparent;
+    margin: 0px;
+    padding: 0px;
+}
+
+.weather-icon {
+    width: 50px;
+    height: auto;
+}
+
+p {
+    font-size: 30px;
+}
+
+#loading {
+    font-size: 24px;
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+}
